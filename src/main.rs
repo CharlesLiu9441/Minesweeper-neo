@@ -228,7 +228,7 @@ impl eframe::App for MinesweeperApp {
                 .collapsible(false)
                 .resizable(false)
                 .show(&set_window_ctx, |ui| {
-                    ui.label("Select difficulty preset:");
+                    ui.label("Difficulty presetd:");
                     for (name, config) in &self.presets {
                         if ui.button(name).clicked() {
                             self.temp_config = *config;
